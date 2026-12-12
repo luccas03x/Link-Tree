@@ -47,18 +47,6 @@ Na página você encontra:
 - Manipular o DOM com JavaScript (`classList.toggle` e `setAttribute`)
 - Publicar um site com o GitHub Pages
 
-## 🚀 Como rodar na sua máquina
-
-```bash
-# Clone o repositório
-git clone https://github.com/luccas03x/Link-Tree.git
-
-# Entre na pasta
-cd Link-Tree
-```
-
-Depois é só abrir o `index.html` no navegador, ou usar a extensão **Live Server** do VS Code.
-
 ## 🙏 Créditos
 
 Projeto base criado pela [Rocketseat](https://www.rocketseat.com.br/) no evento DevLinks, com o instrutor Mayk Brito. O layout original está disponível no [Figma](https://www.figma.com/community/file/1187422022288947321).
